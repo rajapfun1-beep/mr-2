@@ -1,0 +1,7 @@
+{
+  "name": "MR Pro - مستكشف قطع الغيار",
+  "description": "نظام احترافي لفحص توافق قطع الهواتف الذكية وإدارة أعطال الصيانة.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
